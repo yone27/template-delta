@@ -1,0 +1,38 @@
+/* .datepickerDashboard {
+    background: blue;
+}
+ */
+.react-datepicker__header {
+    background: #00568e;
+}
+
+.react-datepicker__day-name {
+    color: white !important;
+}
+
+.react-datepicker__current-month {
+    color: white !important;
+}
+
+.react-datepicker__day[aria-selected="true"] {
+    background-color: #00568e !important;
+    color: white !important;
+}
+
+.react-datepicker__day[aria-disabled="false"][aria-selected="false"] {
+    color: #54595F !important;
+}
+
+.react-datepicker__week {
+    margin: 0;
+}
+
+.react-datepicker__day {
+    margin-left: 1px;
+    margin-right: 1px;
+}
+
+.react-datepicker__day-name {
+    margin-left: 1px;
+    margin-right: 1px;
+}

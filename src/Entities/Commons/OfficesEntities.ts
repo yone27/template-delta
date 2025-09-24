@@ -1,0 +1,31 @@
+export interface OfficesEntities {
+  bankingEntityId: string;
+  codeEntity: string;
+  bankingEntity: string;
+  rif: string;
+  bankingEntityTypeId: string;
+  bankEntityType?: any;
+  bankingSectorId?: any;
+  president: string;
+  vicepresident: string;
+  contactPerson?: string;
+  areaCode?: string;
+  phoneNumber?: string;
+  email?: string;
+  parishId: string;
+  mainOfficeAddress?: string;
+  observations?: string;
+  statusId?: string;
+  bankEntityTypeDescription?: string;
+  // bankName?: string;
+  documentType?: string;
+  document?: string;
+  countryId?: string;
+  states?: string;
+  municipalities?: string;
+  from?: string;
+  to?: string;
+  parish?: any;
+  status?: any;
+  action?: any;
+}

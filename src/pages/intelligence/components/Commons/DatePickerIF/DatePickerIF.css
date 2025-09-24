@@ -1,0 +1,22 @@
+.rw-cell.rw-state-selected {
+  background-color: #00568e;
+}
+
+.chakra-collapse {
+  overflow: initial !important;
+}
+
+.filled-datepicker .rw-widget-picker.rw-widget-container {
+  border-radius: 8px;
+  border: 1px solid var(--gray-400, #a0aec0);
+  background: var(--gray-200, #e2e8f0);
+}
+
+.filled-datepicker input {
+  background: var(--gray-200, #e2e8f0);
+}
+
+.custom-input-datepicker button:disabled:hover,
+.custom-input-datepicker input:disabled:hover {
+  background: #edf2f7 !important;
+}

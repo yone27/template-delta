@@ -1,0 +1,11 @@
+.fix-graph-style {
+  padding-right: 0px !important;
+}
+.fix-graph-style .area-flag {
+  margin: 0;
+}
+
+.removeScroll ::-webkit-scrollbar {
+  width: 0px !important;
+  height: 0px !important;
+}

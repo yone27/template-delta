@@ -1,0 +1,177 @@
+.boxVisible {
+  display: visible;
+  animation: fadeInDown 0.5s forwards;
+  transform-origin: top;
+  box-shadow: 0px 0px 24px -5px rgb(126 149 175);
+
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  z-index: 5000;
+  top: 25px;
+  top: 0px;
+  left: 0px;
+  background: var(--chakra-colors-blackAlpha-600);
+}
+
+.outline-date-input {
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    border: 1px solid var(--gray-300, #CBD5E0);
+    color: #00568E;
+}
+
+.outline-date-input:hover {
+  background-color: #1a73ad !important;
+  color: white !important;
+}
+
+.boxHidden {
+  display: hidden;
+  animation: fadeOutUp 0.01s forwards;
+  transform-origin: top;
+  box-shadow: 0px 0px 24px -5px rgb(126 149 175);
+
+  width: 0.1px;
+  height: 0.1px;
+  position: fixed;
+  z-index: -5000;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+}
+
+.boxHidden .container-calendarRange {
+  display: none;
+}
+
+.textDisabled {
+  opacity: 0.4;
+  cursor: not-allowed !important;
+  box-shadow: var(--chakra-shadows-none);
+}
+
+.bordered-date input {
+  background-color: var(--gray-200, #e2e8f0);
+  border: 1px solid var(--gray-400, #a0aec0);
+  border-radius: 8px;
+}
+.bordered-date button {
+  border: 1px solid var(--gray-400, #a0aec0);
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOutUp {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.container-calendarRange {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  z-index: 10000;
+}
+
+.rdrDefinedRangesWrapper {
+  width: 130px;
+  order: 0;
+  border-top-left-radius: 10px;
+}
+
+.rdrDefinedRangesWrapper::before {
+  content: "";
+  display: block;
+  position: relative;
+  height: 10px;
+  background-color: rgb(207, 212, 218);
+  border-top-left-radius: 10px;
+}
+
+.rdrCalendarWrapper.rdrDateRangeWrapper::before {
+  content: "";
+  display: block;
+  position: relative;
+  height: 10px;
+  background-color: rgb(207, 212, 218);
+  border-top-right-radius: 10px;
+}
+
+.rdrCalendarWrapper.rdrDateRangeWrapper {
+  border-top-right-radius: 10px;
+}
+
+.rdrMonth {
+  width: 21.667em;
+}
+
+@media (max-width: 920px) {
+  .rdrDateRangePickerWrapper {
+    flex-direction: column-reverse;
+  }
+
+  .rdrDefinedRangesWrapper {
+    width: 100%;
+    order: 0;
+    border-top-left-radius: 0;
+  }
+
+  .rdrStaticRanges {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .rdrInputRanges {
+    display: flex;
+    justify-content: center;
+  }
+  .rdrCalendarWrapper.rdrDateRangeWrapper {
+    order: 1;
+    width: 100%;
+  }
+
+  .rdrDefinedRangesWrapper::before {
+    content: "";
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .rdrMonth {
+    width: 15.667em;
+  }
+  .rdrStaticRange {
+    border: 1px solid #eff2f7;
+  }
+}
+@media (max-width: 400px) {
+  .rdrMonth {
+    width: 100%;
+  }
+  .rdrMonths.rdrMonthsHorizontal {
+    display: block;
+  }
+  .rdrMonthAndYearWrapper {
+    height: auto;
+    padding: 0;
+  }
+  .rdrMonth {
+    padding: 0 0.833em 0.666em 0.833em;
+  }
+}

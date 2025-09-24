@@ -1,0 +1,48 @@
+export interface ChartFilterStandarProps {
+  isPayType?: boolean;
+  isCurrency?: boolean;
+  isLimit?: boolean;
+  onChangeCurrency?: (currency: number) => void;
+  isDonwload?: boolean;
+  isLoading?: boolean;
+  isReset?: boolean;
+  isDownloadFiles?: boolean;
+  titleCard?: string;
+  idTransaction?: number;
+  chartComponent?: string;
+  isReload?: boolean;
+  isBankEntities?: boolean;
+  isTypePerson?: boolean;
+  isPersonType?: boolean;
+  isParticipants?: boolean;
+  isImport?: boolean;
+  isSeniatDebt?: boolean;
+  isAmount?: boolean;
+  isMultiMonthSelector?: boolean;
+  multiMonthMinDate?: Date;
+  multiMonthMaxDate?: Date;
+  multiMonthVariant?: string;
+  isOnRefreshMultiMonth?: boolean;
+  loadingButton?: boolean;
+  isCalendar?: boolean;
+  payTypeValues?: any;
+  formik?: any;
+  initialValues?: any;
+  bankingEntities?: any;
+  custonFunctionDate?: any;
+  onChangeBankingEntities?: any;
+  onChangeEconomicActivities?: any;
+  onFilterEconomicActivities?: any;
+  isEconomicActivity?: any;
+  economicActivities?: any;
+  refCard?: any;
+  itemsDownload?: {
+    value: string;
+    idTransaction: string;
+    name: string;
+    downloadFile: () => void;
+  }[];
+  widthGeneral?: string;
+  flexGeneral?: number;
+  isLayerFilter?: boolean;
+}

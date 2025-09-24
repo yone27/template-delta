@@ -1,0 +1,14 @@
+/* Ejemplo de fonts/inter/stylesheet.css */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    src: url('/fonts/inter/inter-v18-latin-regular') format('woff2');
+  }
+  @font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    src: url('/fonts/inter/inter-v18-latin-700.woff2') format('woff2');
+  }
+  

@@ -1,0 +1,8 @@
+.currency-rate .bold {
+  color: var(--gray-600, #4a5568);
+  /* TextoBold/Grande */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24px; /* 150% */
+}

@@ -1,0 +1,26 @@
+.slide-in {
+  animation: slide-in-animation 0.3s ease-in;
+}
+
+@keyframes slide-in-animation {
+  from {
+    transform: translateX(-100px);
+  }
+  to {
+    transform: translateX();
+  }
+}
+
+
+.slide-out {
+  animation: slide-out-animation 0.1s ease-in;
+}
+
+@keyframes slide-out-animation {
+  from {
+    transform: translateX(100px);
+  }
+  to {
+    transform: translateX();
+  }
+}

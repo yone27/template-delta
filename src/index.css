@@ -1,0 +1,243 @@
+button:disabled:hover {
+  background: #1a73ad !important;
+}
+
+.hover-disabled:disabled:hover {
+  background: transparent !important;
+}
+
+.chakra-collapse {
+  overflow: initial !important;
+}
+
+.mt16 {
+  margin-top: 16px;
+}
+
+.ml0 {
+  margin-left: 0 !important;
+}
+.mt8 {
+  margin-top: 8px;
+}
+
+.nomargin {
+  margin: 0 !important;
+}
+.mt-16 {
+  margin-top: -16px;
+}
+.mr8 {
+  margin-right: 8px;
+}
+
+label.title-filters {
+  font-size: 14px;
+}
+
+.table-custom-temp td {
+  border: 1px solid black;
+}
+
+.webviewer > * {
+  height: 50vh;
+}
+
+.normal-hover button:disabled:hover {
+  background: #edf2f7 !important;
+}
+
+.rw-state-focus .rw-popup-container {
+  z-index: 90000000000;
+}
+
+.btn-download-white:disabled:hover {
+  background: var(--chakra-colors-gray-100) !important;
+}
+.custom-select-country button {
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid var(--gray-400, #a0aec0);
+}
+.no-cursors * {
+  cursor: default !important;
+}
+
+.button-no-margin-icon > * {
+  margin: 0 !important;
+}
+
+.color-sudeban-icon-select div {
+  color: #3182ce;
+}
+
+.color-sudeban-icon-select.hidden div svg {
+  display: none;
+}
+
+.table-custom-2 {
+  background-color: transparent !important;
+  border-radius: 0 !important;
+  border-top-left-radius: 16px !important;
+  border-top-right-radius: 16px !important;
+}
+.table-custom-2 table thead tr {
+  background-color: #cbd5e0;
+}
+.table-custom-2 table thead th {
+  color: #333333 !important;
+  font-size: 14px;
+  font-weight: 700;
+}
+.table-custom-2 table thead tr.top-header th {
+  color: #fff !important;
+}
+
+.select-none {
+  user-select: none;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.button-no-margin-icon > * {
+  margin: 0 !important;
+}
+
+.center-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.custom-select-filter-multi-select button.chakra-menu__menu-button {
+  border: 0.5px solid rgb(49, 130, 206);
+  background: transparent;
+  color: rgb(49, 130, 206);
+  height: 24px;
+  font-size: 12px;
+  line-height: 1px;
+}
+
+.custom-select-filter-multi-select button.chakra-menu__menu-button div {
+  top: 2px;
+  font-size: 20px;
+}
+
+.hover-row {
+  position: relative;
+}
+
+.floating-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.hover-row:hover .floating-button {
+  opacity: 1;
+  transform: translateY(-50%) translateX(-5px);
+  z-index: 20000;
+}
+
+.custom-datepicker-clients {
+  background: #e2e8f0;
+  color: #333333;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  border: 1px solid var(--gray-400, #A0AEC0);
+  border-radius: 8px;
+  height: 24px;
+  padding: 0px 8px;
+}
+
+.custom-icon-datepicker-clients {
+  
+  color: #333333;
+}
+
+.custom-input-color-colums-table::placeholder {
+  color: #333;
+  opacity: 1; /* Asegura visibilidad en algunos navegadores */
+}
+
+.no-borders-right > * {
+  border-right: none !important;
+}
+
+.border-radius-corner-left > :first-child {
+  border-top-left-radius: 8px;
+}
+.border-radius-corner-left > :last-child {
+  border-bottom-left-radius: 8px;
+}
+
+.border-radius-corner-right > :first-child {
+  border-top-right-radius: 8px;
+}
+.border-radius-corner-right > :last-child {
+  border-bottom-right-radius: 8px;
+}
+
+.br-tl8 {
+  border-top-left-radius: 8px !important;
+}
+.br-bl8 {
+  border-bottom-left-radius: 8px !important;
+}
+.br-tr8 {
+  border-top-right-radius: 8px !important;
+}
+.br-br8 {
+  border-bottom-right-radius: 8px !important;
+}
+
+.mb20 {
+  margin-bottom: 20px;
+}
+
+.position-relative { 
+  position: relative;
+}
+
+.filter-by-month-table-content .filter-by-month-table-content-input-container {
+  padding: 8px !important;
+}
+
+.filter-by-month-table-content .filter-by-month-table-content-item {
+  padding: 8px !important;
+}
+.filter-by-month-table-content .filter-by-month-table-content-item p {
+  font-size: 12px !important;
+}
+
+.filter-by-month-table-content .filter-by-month-table-content-input {
+  font-size: 12px !important;
+}
+
+.filter-by-month-table-content-item label {
+  text-transform: capitalize;
+}
+
+
+.custom-checkbox-sustitution {
+  border: 1px solid rgb(49, 130, 206) !important;
+  border-radius: 0.375rem !important;
+  padding: 0px 15px !important;
+  height: 2.5rem !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-family: "Roboto" !important;
+  outline-offset: 2px !important;
+  line-height: normal !important;
+}
+
+.custom-checkbox-sustitution:checked {
+  background-color: #00568E;
+}

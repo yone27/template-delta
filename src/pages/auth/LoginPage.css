@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.content-container {
+  width: 100%;
+  max-width: 442px;
+  /* max-height: 500px; */
+  margin: 50px auto;
+  padding: 24px 50px;
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0px 4px 6px -2px rgba(0, 0, 0, 0.05),
+    0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.input-field {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.forgot-password {
+  margin: 16px;
+  color: #7a7a7a;
+  font-size: 16px;
+  font-family: Roboto, sans-serif;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+}
+
+.login-button {
+  width: 209px !important;
+  height: 48px !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+  border-radius: 8px !important;
+  background-color: #00568e !important;
+  color: white !important;
+  font-size: 20px !important;
+  font-family: Roboto;
+  line-height: 25px !important;
+}
+
+.logo-container {
+  width: 100%;
+  height: 88px;
+  background: white;
+  position: relative;
+}
+
+.logo-image {
+  position: absolute;
+  top: 50%;
+  left: 20px; /* Ajusta la distancia desde el borde izquierdo según tu preferencia */
+  transform: translateY(-50%);
+}
+
+.secondBox {
+  width: 100%;
+  height: 8px;
+  background: #00568e;
+  position: relative;
+}
+
+@media screen and (max-width: 768px) {
+  .logo-container {
+    height: 60px;
+  }
+
+  .logo-image {
+    width: 80px; /* Ajusta el tamaño de la imagen para pantallas más pequeñas */
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .logo-container {
+    height: 40px;
+  }
+
+  .logo-image {
+    width: 60px; /* Ajusta el tamaño de la imagen para pantallas aún más pequeñas */
+  }
+}
+
+/* Estilos para dispositivos móviles */
+@media screen and (max-width: 480px) {
+  .content-container {
+    max-width: 300px;
+  }
+
+  .login-button {
+    font-size: 18px;
+  }
+}
+
+.swal2-popup .swal2-actions .swal2-confirm {
+  background-color: #00568e;
+  color: #fff;
+  border: 0px solid #00568e;
+  width: 208px;
+  height: 40px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: "Inter";
+  font-weight: "bold";
+  box-shadow: "0px 0px 20px 0px rgba(0, 0, 0, 0.40)";
+}
+
+.swal2-popup .swal2-actions .swal2-cancel {
+  background-color: #00568e;
+  color: #fff;
+  border: 0px solid #00568e;
+  width: 208px;
+  height: 40px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: "Inter";
+  font-weight: "bold";
+  box-shadow: "0px 0px 20px 0px rgba(0, 0, 0, 0.40)";
+}
+
+.swal2-popup .swal2-actions .swal2-confirm:focus,
+.swal2-popup .swal2-actions .swal2-cancel:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* isMobile */
+@media screen and (max-width: 1000px) {
+  .input-field {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}
+/* isTablet */
+@media screen and (max-width: 1280px) {
+  .input-field {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}
